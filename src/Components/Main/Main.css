@@ -1,0 +1,129 @@
+.m-text{
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.m-text h1{
+    font-size: 35px;
+}
+
+
+.m-text p{
+    font-size: 20px;
+}
+
+
+
+.m-img{
+    width: 100%;
+    height: 250vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+
+
+.m1-img{
+  width: 50%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.m2-img{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+.m1-img img {
+    width: 400px;
+    padding: 20px;
+    height: 700px;
+}
+
+
+
+.m2-img img {
+    width: 400px;
+    padding: 20px;
+    height: 700px;
+}
+
+
+.m-text-card{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-m{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.text-m h1{
+    height: 35px;
+}
+
+.text-m p{
+    font-size: 20px;
+}
+
+
+.card-m{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.card-m2{
+    width: 300px;
+    height: 210px;
+    border: 2px solid gray;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+.img1{
+    width: 200px;
+    height: 30px;
+}
+
+.img2{
+    width: 80px;
+    height: 70px;
+}
